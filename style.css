@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: rgb(177, 177, 177);
+  /* display: flex;
+    justify-content: space-between;
+    align-items: baseline; */
+}
+.header-container-1 {
+  width: 80%; /* ограничиваем ширину содержимого */
+  max-width: 1200px; /* опционально: максимальная ширина */
+  margin: 0 auto; /* центрируем */
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 20px 0; /* вертикальные отступы */
+}
+.nav_links {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.logo {
+  font-size: 30px;
+}
+a {
+  cursor: pointer;
+  text-decoration: none;
+  color: rgb(58, 58, 58);
+}
+a:active {
+  color: #47065a;
+}
+.header-container-2 {
+  width: 80%; /* ограничиваем ширину содержимого */
+  max-width: 1200px; /* опционально: максимальная ширина */
+  height: auto;
+  margin: 0 auto; /* центрируем */
+  display: flex;
+  justify-content: space-between;
+}
+.intro-container {
+  width: 30%;
+}
+.intro-container h1 {
+  font-size: 35px;
+}
+.intro-container p {
+  font-size: 28px;
+}
+.box {
+  background-color: rgb(120, 119, 119);
+  width: 50%;
+  height: 200px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box p {
+  font-size: 27px;
+}
+.main-wrapper {
+  width: 80%;
+  max-width: 1200px;
+  margin: 20px auto 0;
+  display: flex;
+  gap: 30px;
+}
+
+main {
+ flex: 3; /* занимает 75% ширины */
+  width: auto; /
+}
+.blocks {
+  width: 100%;
+  margin: 20px auto 0;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.block {
+  background-color: rgb(177, 177, 177);
+  width: 290px;
+  height: 290px;
+  font-size: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.feed-block {
+  background-color: rgb(177, 177, 177);
+  width: 100%;
+  height: 70px;
+  margin: 20px auto 0;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  padding: 30px;
+}
+footer {
+  background-color: rgb(177, 177, 177);
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  align-items: center;
+}
+.sidebar{
+  flex: 1; /* занимает 25% ширины */
+  background-color: rgb(230, 230, 230);
+  padding: 25px;
+  border-radius: 10px;
+  height: fit-content;
+}
+.sidebar h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+.sidebar-item {
+  background-color: rgb(200, 200, 200);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+@media (max-width: 768px) {
+  .main-wrapper {
+    flex-direction: column; 
+  }
+  
+  .header-container-2 {
+    flex-direction: column; 
+  }
+  
+  .intro-container,
+  .box {
+    width: 100%; 
+  }
+}
